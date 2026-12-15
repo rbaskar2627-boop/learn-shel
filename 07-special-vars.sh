@@ -11,3 +11,7 @@ echo "Home directory of the current user: $HOME"
 echo "PID of the current script: $$"
 sleep 10 &
 echo "PID of the command running in background now: $!" 
+wait $! # scripts waits until $! command complete
+echo "Line number: $LINENO"
+echo "Previous command exit status: $?"
+echo "Total time execute for this script: $Seconds"
