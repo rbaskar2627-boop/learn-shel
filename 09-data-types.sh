@@ -11,3 +11,6 @@ declare -i COUNT=5 # i am declaring as intiger
 COUNT=COUNT+1
 
 echo "count is:$COUNT"
+
+FRUITS=("Apple" "Banana" "Papaya") # This is called as array
+echo "All fruits: {$FRUITS[@]}"
