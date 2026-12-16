@@ -16,3 +16,6 @@ FRUITS=("Apple" "Banana" "Papaya") # This is called as array
 echo "All fruits: ${FRUITS[@]}"
 echo "First fruit: ${FRUITS[0]}"
 echo "Third fruit: ${FRUITS[2]}"
+
+name="Baskar Reddy R"
+echo "${name}ajala"
