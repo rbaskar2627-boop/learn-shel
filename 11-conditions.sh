@@ -8,7 +8,7 @@ exit 1
 fi
 
 echo "proceeding...."
-dnf install nginxxxx -y
+dnf install nginx -y
 
 if[ $? -ne 0 ]; then
 echo "Ngnix instalation is failed"
@@ -17,7 +17,7 @@ else
 echo "Ngnix installation is success"
 fi
 
-dnf install mysqlll -y 
+dnf install mysql -y 
 
 if[ $? -ne 0 ]; then
 echo "mysql clint instalation is failed"
