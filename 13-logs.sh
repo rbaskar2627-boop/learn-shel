@@ -22,7 +22,6 @@ echo "{$2}..success" | tee -a $logs_file
 fi
 }
 
-echo "Proceeding...."
 dnf install nginx -y &>> $logs_file
 validate $? "Nginx Installation"
 
