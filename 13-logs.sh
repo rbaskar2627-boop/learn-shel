@@ -11,7 +11,7 @@ fi
 
 mkdir -p $logs_folder
 
-echo "Script started execuation at $(date)"
+echo "Script started execuation at $(date +"%F %T")"
 
 validate(){
 if [ $1 -ne 0 ]; then
