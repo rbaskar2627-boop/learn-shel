@@ -24,7 +24,7 @@ fi
 
 for package in $@
 do
-dnf installed $package &>> $logs_file
+dnf list installed $package &>> $logs_file
 if [ $? -ne 0 ]; then
 echo "Going to install: ${package}"
 dnf install $package -y &>> $logs_file
